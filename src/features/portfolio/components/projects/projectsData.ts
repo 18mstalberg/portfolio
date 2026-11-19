@@ -49,12 +49,13 @@ export const projects: Project[] = [
         context: "Client project · Uptech Studio",
         tagline: "Automated alert detection from healthcare monitor screens, for Digital Diagnostics",
         description:
-            "A system that watches patient monitor screens and flags when one shows an alert, like heart rate or blood pressure. A desktop agent captures the screens, an AWS server detects the alerts, and a web dashboard shows them, all built for a HIPAA-regulated environment.",
+            "A system that watches patient monitor screens and flags when one shows an alert, like heart rate or blood pressure. A desktop agent captures the screens, an AWS server detects the alerts, and a real-time web dashboard shows them, all built for a HIPAA-regulated environment.",
         highlights: [
+            "Independently architected and built the whole system, from the desktop agent and detection service to the dashboard and AWS infrastructure.",
             "Built a Python desktop agent that automatically captures screenshots of patient monitors and sends them to an AWS server for processing.",
             "Wrote a custom image processing and detection algorithm that spots alerts in under a second.",
             "Tracked 100+ monitors in total: 10+ at each of dozens of locations.",
-            "Built a Next.js dashboard hosted on AWS, with login and access control through Amazon Cognito.",
+            "Built a real-time Next.js dashboard hosted on AWS, with login and access control through Amazon Cognito.",
             "Worked within HIPAA requirements, using AWS services configured to protect patient health information.",
         ],
         technologies: ["Python", "Image Processing", "TypeScript", "Next.js", "AWS", "Amazon Cognito"],

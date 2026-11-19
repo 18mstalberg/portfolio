@@ -17,8 +17,12 @@ const ProfileCard = () => {
                         />
                     </div>
                     <h3 className="sm:text-2xl text-xl font-semibold pt-2">Micah Stalberg</h3>
+                    <p className="text-sm font-medium text-(--accent)">Software Engineer</p>
+                    <p className="text-xs uppercase tracking-wide text-(--text-tertiary) mb-3">
+                        Full-Stack · Backend Systems · Cloud Infrastructure
+                    </p>
                     <p className="sm:text-base text-sm text-(--text-secondary)">
-                        Full-stack software engineer with experience across multiple technology stacks, building scalable and impactful software solutions. Always looking to improve and build better systems.
+                        I design and build full-stack applications, backend systems, and cloud infrastructure, taking projects from requirements and architecture through to production.
                     </p>
                     <div className="w-full flex flex-col gap-4 items-center">
                         <div className="flex flex-row items-center justify-center gap-6 mt-2">
