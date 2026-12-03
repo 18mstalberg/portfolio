@@ -1,4 +1,9 @@
+import holisticPetHubShots from "../../../assets/holistic-pet-hub.jpg";
+
 export type ProjectStatus = "Complete" | "In progress";
+
+// Built-in illustrated covers. Set `image` on a project to use a real screenshot instead.
+export type CoverArt = "terminal" | "pipeline" | "ocpp" | "mobile";
 
 export type Project = {
     id: string;
@@ -12,15 +17,24 @@ export type Project = {
     technologies: string[];
     status?: ProjectStatus;
     featured?: boolean;
+    cover: {
+        art: CoverArt;
+        // Accent hex used to tint the cover and detail page.
+        accent: string;
+        // Optional screenshot, imported from src/assets so the base path is handled.
+        image?: string;
+    };
     links?: {
         github?: string;
         demo?: string;
         appStore?: string;
         googlePlay?: string;
+        // The client's own site. Shown as context, not as a demo of my work.
+        clientSite?: string;
     };
 };
 
-// Featured projects render first. Only list a project once its repo is public —
+// Featured projects render first and larger. Only list a project once its repo is public —
 // reviewers will click through.
 export const projects: Project[] = [
     {
@@ -38,6 +52,7 @@ export const projects: Project[] = [
             "Shut down cleanly by finishing in-flight requests first.",
         ],
         technologies: ["Rust", "Tokio", "TCP", "HTTP/1.1", "Docker"],
+        cover: { art: "terminal", accent: "#f97316" },
         featured: true,
         links: {
             // github: "https://github.com/18mstalberg/<repo>",
@@ -59,6 +74,7 @@ export const projects: Project[] = [
             "Worked within HIPAA requirements, using AWS services configured to protect patient health information.",
         ],
         technologies: ["Python", "Image Processing", "TypeScript", "Next.js", "AWS", "Amazon Cognito"],
+        cover: { art: "pipeline", accent: "#2dd4bf" },
         status: "Complete",
     },
     {
@@ -75,7 +91,11 @@ export const projects: Project[] = [
             "Troubleshot communication issues between charging hardware and the cloud backend.",
         ],
         technologies: ["TypeScript", "OCPP", "EV Charging"],
+        cover: { art: "ocpp", accent: "#34d399" },
         status: "Complete",
+        links: {
+            clientSite: "https://evmatch.com/",
+        },
     },
     {
         id: "holistic-pet-hub",
@@ -92,6 +112,7 @@ export const projects: Project[] = [
             "Integrated RevenueCat to run the Premium subscription and free trial across iOS and Android.",
         ],
         technologies: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Edge Functions", "RevenueCat"],
+        cover: { art: "mobile", accent: "#fbbf24", image: holisticPetHubShots },
         status: "Complete",
         links: {
             appStore: "https://apps.apple.com/app/id6547833947",
@@ -99,3 +120,8 @@ export const projects: Project[] = [
         },
     },
 ];
+
+/** Featured projects first, otherwise in the order listed above. */
+export const orderedProjects = [...projects].sort((a, b) => Number(b.featured ?? false) - Number(a.featured ?? false));
+
+export const getProject = (id: string | undefined) => projects.find((p) => p.id === id);
