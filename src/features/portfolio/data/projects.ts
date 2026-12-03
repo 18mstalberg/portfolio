@@ -53,7 +53,6 @@ export const projects: Project[] = [
         ],
         technologies: ["Rust", "Tokio", "TCP", "HTTP/1.1", "Docker"],
         cover: { art: "terminal", accent: "#f97316" },
-        featured: true,
         links: {
             // github: "https://github.com/18mstalberg/<repo>",
         },
@@ -73,6 +72,7 @@ export const projects: Project[] = [
             "Built a real-time Next.js dashboard hosted on AWS, with login and access control through Amazon Cognito.",
             "Worked within HIPAA requirements, using AWS services configured to protect patient health information.",
         ],
+        featured: true,
         technologies: ["Python", "Image Processing", "TypeScript", "Next.js", "AWS", "Amazon Cognito"],
         cover: { art: "pipeline", accent: "#2dd4bf" },
         status: "Complete",
