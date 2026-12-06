@@ -2,7 +2,7 @@ export const profile = {
   name: "Micah Stalberg",
   firstName: "Micah",
   role: "Software Engineer",
-  specialties: "Full-Stack · Backend Systems · Cloud Architecture",
+  specialties: "Full-Stack · Cloud Infrastructure · Client Delivery",
   location: "Central Oregon",
   email: "micahrain2000@gmail.com",
   github: { handle: "18mstalberg", url: "https://github.com/18mstalberg" },
@@ -10,9 +10,9 @@ export const profile = {
     handle: "micah-stalberg",
     url: "https://www.linkedin.com/in/micah-stalberg-490101182/",
   },
-  headline: "I build backend systems and the cloud they run on.",
+  headline: "I turn customer problems into production systems.",
   intro:
-    "I design and build full-stack applications, backend systems, and cloud infrastructure, taking projects from requirements and architecture through to production.",
+    "I work directly with clients to scope, build, and deploy full-stack applications and cloud infrastructure, from the first conversation to production.",
   // PDF in /public. Set to undefined to hide the download button.
   resumeFile: "resume.pdf" as string | undefined,
 };

@@ -12,9 +12,9 @@ const STAT_ICONS: Record<Stat["icon"], IconType> = {
 };
 
 const principles = [
+    { title: "Close to the customer", body: "Requirements from the people using the software, not a ticket passed through three hands." },
     { title: "Architecture first", body: "Decisions about data, boundaries, and infrastructure made up front, not patched in later." },
-    { title: "End-to-end ownership", body: "From initial requirements through implementation to production deployment." },
-    { title: "Built to be maintained", body: "Readable code, tested behaviour, and systems the next engineer can work in." },
+    { title: "Built to be handed off", body: "Tested code and clear documentation, so clients and the next engineer can run what I build." },
 ];
 
 const About = () => (

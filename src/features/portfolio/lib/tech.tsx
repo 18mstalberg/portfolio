@@ -131,6 +131,7 @@ const TECH: Record<string, TechMeta> = {
     TCP: { icon: LuNetwork, color: GENERIC },
     "HTTP/1.1": { icon: LuGlobe, color: GENERIC },
     OCPP: { icon: LuPlug, color: "#34d399", hint: "Open Charge Point Protocol" },
+    OCPI: { icon: LuPlug, color: "#34d399", hint: "Open Charge Point Interface" },
     "EV Charging": { icon: LuZap, color: "#34d399" },
     "Image Processing": { icon: LuScanEye, color: GENERIC },
     "Edge Functions": { icon: LuZap, color: "#3ecf8e" },

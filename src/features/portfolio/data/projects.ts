@@ -71,6 +71,8 @@ export const projects: Project[] = [
             "Tracked 100+ monitors in total: 10+ at each of dozens of locations.",
             "Built a real-time Next.js dashboard hosted on AWS, with login and access control through Amazon Cognito.",
             "Worked within HIPAA requirements, using AWS services configured to protect patient health information.",
+            "Day-to-day technical contact for Digital Diagnostics after kickoff: ran weekly standups, turned feedback from Slack, email, text, and calls into tickets, and demoed changes to refine the solution.",
+            "Documented the system and walked their team through the dashboard, how the automated alert calls to on-site staff work, and creating users for the admin dashboard.",
         ],
         featured: true,
         technologies: ["Python", "Image Processing", "TypeScript", "Next.js", "AWS", "Amazon Cognito"],
@@ -80,7 +82,7 @@ export const projects: Project[] = [
     {
         id: "evmatch-ocpp",
         name: "EVMatch Charger Integration",
-        context: "Client project · Uptech Studio",
+        context: "Client project · Uptech Studio, then direct contract",
         tagline: "OCPP integration for EVMatch, a smart EV charging platform for apartments, homes, and businesses",
         description:
             "EVMatch provides affordable, customer-focused EV charging. I worked on the backend that communicates with chargers over the OCPP protocol, turning charger data into the values customers see and control in the EVMatch mobile app.",
@@ -89,8 +91,10 @@ export const projects: Project[] = [
             "Built backend support for customers to track, start, and stop charging sessions from the mobile app.",
             "Tested against physical chargers to make sure data and commands were sent and received correctly.",
             "Troubleshot communication issues between charging hardware and the cloud backend.",
+            "Sole technical contact for EVMatch: ran weekly standups and worked through issues and feedback with their team over Slack, email, and calls.",
+            "After the Uptech engagement, EVMatch contracted me directly (Dec 2025 – Apr 2026) to move charger functionality from OCPI to OCPP: fixing and securing it along the way, validating it through hands-on testing with physical chargers, and documenting the setup for their team.",
         ],
-        technologies: ["TypeScript", "OCPP", "EV Charging"],
+        technologies: ["TypeScript", "OCPP", "OCPI", "EV Charging"],
         cover: { art: "ocpp", accent: "#34d399" },
         status: "Complete",
         links: {
@@ -110,6 +114,7 @@ export const projects: Project[] = [
             "Built pet profiles (breed, age, health conditions) that personalize product recommendations.",
             "Built the backend on Supabase, using Postgres, auth, and edge functions for server-side logic.",
             "Integrated RevenueCat to run the Premium subscription and free trial across iOS and Android.",
+            "Day-to-day technical contact after kickoff: ran weekly standups, turned client feedback into tickets, and helped the client set up the product content that feeds the app.",
         ],
         technologies: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Edge Functions", "RevenueCat"],
         cover: { art: "mobile", accent: "#fbbf24", image: holisticPetHubShots },

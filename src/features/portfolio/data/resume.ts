@@ -1,5 +1,5 @@
 export const objective =
-    "Software engineer experienced in designing and delivering full-stack applications, backend systems, and cloud infrastructure. Strong focus on system architecture, technical problem-solving, and building software with long-term maintainability in mind. Experienced in independently taking projects from initial requirements and architectural decisions through implementation and production deployment.";
+    "Software engineer who works directly with clients to scope, build, and deploy full-stack applications, backend systems, and cloud infrastructure. Experienced as the day-to-day technical contact on client projects: running standups, turning feedback into working software, and documenting systems so client teams can operate them. Strong focus on system architecture and building software with long-term maintainability in mind.";
 
 export type Experience = {
     id: string;
@@ -24,11 +24,12 @@ export const experiences: Experience[] = [
         timeframe: "Nov 2025 – Nov 2026",
         technologies: "TypeScript, React, Ruby on Rails, PostgreSQL, AWS, Terraform, Nx, GitHub Actions",
         achievements: [
-            "Led migration of Rails-rendered workflows to React and TypeScript within an Nx monorepo, building reusable UI components and improving frontend maintainability.",
-            "Built and maintained REST APIs, background jobs, and PostgreSQL-backed features supporting sales, customer management, operations, billing, and internal workflows.",
+            "Maintained AWS and Terraform-managed Coder developer environments, configuring compute resources, environment settings, shared infrastructure components, and access controls.",
+            "Diagnosed production issues across application, database, and infrastructure layers; used logs, automated testing, and code review to identify root causes and improve reliability.",
+            "Led migration of Rails-rendered workflows to React and TypeScript within an Nx monorepo, improving modularity and separation between frontend and backend code.",
+            "Built Rails APIs, background jobs, and PostgreSQL-backed features used for sales, customer management, operations, billing, and internal workflows.",
+            "Documented technical requirements and implementation decisions, participated in architecture reviews, and collaborated with engineering teams on system improvements.",
             "Used written specifications, agentic coding tools, and MCP integrations as part of feature development and architecture reviews.",
-            "Investigated and resolved production issues using logs and monitoring, reviewed code, wrote RSpec and Vitest tests, and improved CI/CD workflows in GitHub Actions.",
-            "Maintained AWS, Terraform, and Coder-based development infrastructure used by engineering teams.",
         ],
     },
     {
@@ -38,15 +39,16 @@ export const experiences: Experience[] = [
         monogram: "U",
         location: "Bend, OR",
         timeframe: "Jun 2024 – Present",
-        employmentNote: "Full-time through Oct 2025; contract since Nov 2025",
+        employmentNote: "Full-time through Oct 2025; part-time contract since Nov 2025",
         technologies: "TypeScript, React, Python, PostgreSQL, AWS, Terraform, Docker, Flutter, Firebase, Supabase",
         achievements: [
             "Independently architected and built a HIPAA-compliant healthcare monitoring system, integrating a Python computer-vision desktop agent, authenticated real-time dashboard, and AWS infrastructure. Monitored 100+ patient monitors across dozens of healthcare locations, detecting alerts in under one second.",
+            "Served as day-to-day technical contact for client projects, and sole contact for EVMatch: ran weekly standups, turned issues and feedback from Slack, email, text, and calls into tickets, and demoed solutions to refine them with clients.",
+            "Configured secure AWS networking for healthcare applications, including VPCs, subnets, VPN connectivity, security groups, private database access, and IAM policies.",
+            "Designed and deployed AWS infrastructure using EC2, RDS, Lambda, S3, Terraform, and Docker; configured monitoring, secure access, and automated deployment workflows.",
+            "Implemented and troubleshot OCPP integrations across charging hardware, network-connected devices, and cloud management platforms, diagnosing communication and interoperability issues. EVMatch then contracted me directly (Dec 2025 – Apr 2026) to migrate charger functionality from OCPI to OCPP.",
             "Built and launched a subscription mobile app for iOS and Android as its sole developer, including barcode scanning, AI-powered product recommendations, a catalog with thousands of items, authentication, a Supabase backend, and RevenueCat payments.",
-            "Worked directly with clients to define requirements and build and launch web and mobile features and backend services.",
-            "Implemented and troubleshot EV charging integrations involving OCPP, charging hardware, and cloud management platforms.",
-            "Refactored legacy applications and optimized PostgreSQL schemas, queries, and migrations to improve application performance, data integrity, and maintainability.",
-            "Deployed backend services and AWS infrastructure using Terraform and Docker, supporting automated deployments, application monitoring, and production reliability.",
+            "Wrote client documentation and walkthroughs for the systems I delivered, covering dashboard use, automated alert calls to on-site staff, and admin user setup, so client teams could run them on their own.",
         ],
     },
     {
@@ -58,8 +60,8 @@ export const experiences: Experience[] = [
         timeframe: "Sep 2023 – Jun 2024",
         technologies: "Python, FastAPI, AWS (EC2, S3, RDS), Docker",
         achievements: [
-            "Led cloud infrastructure work for a grant-funded research project, building AWS resources and containerized Python APIs.",
-            "Worked with researchers to define requirements and design technical solutions; tutored students in introductory and advanced computer science.",
+            "Led cloud infrastructure work for a grant-funded research project, deploying AWS EC2, S3, and RDS resources and containerized Python services.",
+            "Collaborated with researchers to define infrastructure requirements and technical solutions; explained computer science concepts to students with varying technical backgrounds.",
         ],
     },
 ];
@@ -68,8 +70,10 @@ export type Credential = {
     kind: "degree" | "certification" | "training";
     title: string;
     issuer?: string;
-    date: string;
+    // Earned date, e.g. "Jun 2025". For in-progress entries, the target date if known.
+    date?: string;
     detail?: string;
+    inProgress?: boolean;
 };
 
 export const credentials: Credential[] = [
@@ -85,6 +89,12 @@ export const credentials: Credential[] = [
         title: "AWS Certified Cloud Practitioner (CLF-C02)",
         issuer: "Amazon Web Services",
         date: "Jun 2025",
+    },
+    {
+        kind: "certification",
+        title: "Cisco Certified Network Associate (CCNA 200-301)",
+        issuer: "Cisco",
+        inProgress: true,
     },
     {
         kind: "training",

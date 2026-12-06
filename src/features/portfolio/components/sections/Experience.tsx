@@ -96,21 +96,35 @@ const Experience = () => (
 
             <Reveal className="mt-20">
                 <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-fg-subtle">Education &amp; credentials</h3>
-                <ul className="mt-5 grid gap-4 md:grid-cols-3">
+                <ul className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
                     {credentials.map((c) => {
                         const Icon = CREDENTIAL_ICONS[c.kind];
                         return (
-                            <li key={c.title} onPointerMove={trackPointer} className="card spotlight flex gap-4 rounded-2xl p-5">
-                                <span className="icon-tile size-10 shrink-0">
+                            <li
+                                key={c.title}
+                                onPointerMove={trackPointer}
+                                className={`card spotlight flex gap-4 rounded-2xl p-5 ${c.inProgress ? "border-dashed!" : ""}`}
+                            >
+                                <span className={`icon-tile size-10 shrink-0 ${c.inProgress ? "opacity-60" : ""}`}>
                                     <Icon className="size-5" aria-hidden />
                                 </span>
                                 <div className="min-w-0">
-                                    <p className="font-medium leading-snug text-fg">{c.title}</p>
+                                    <p className={`font-medium leading-snug ${c.inProgress ? "text-fg/80" : "text-fg"}`}>{c.title}</p>
                                     {c.issuer && <p className="mt-1 text-sm text-fg-muted">{c.issuer}</p>}
-                                    <p className="mt-2 font-mono text-xs text-fg-subtle">
-                                        {c.date}
-                                        {c.detail && <span className="text-accent-soft"> · {c.detail}</span>}
-                                    </p>
+                                    {c.inProgress ? (
+                                        <p className="mt-2 flex flex-wrap items-center gap-2 font-mono text-xs text-fg-subtle">
+                                            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 px-2 py-0.5 text-amber-300">
+                                                <span className="size-1.5 animate-pulse rounded-full bg-amber-300" aria-hidden />
+                                                In progress
+                                            </span>
+                                            {c.date && <span>Expected {c.date}</span>}
+                                        </p>
+                                    ) : (
+                                        <p className="mt-2 font-mono text-xs text-fg-subtle">
+                                            {c.date}
+                                            {c.detail && <span className="text-accent-soft"> · {c.detail}</span>}
+                                        </p>
+                                    )}
                                 </div>
                             </li>
                         );
