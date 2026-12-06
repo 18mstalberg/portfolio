@@ -2,7 +2,7 @@ export const profile = {
   name: "Micah Stalberg",
   firstName: "Micah",
   role: "Software Engineer",
-  specialties: "Full-Stack · Cloud Infrastructure · Client Delivery",
+  specialties: "Full-Stack · Backend Systems · Cloud Architecture",
   location: "Central Oregon",
   email: "micahrain2000@gmail.com",
   github: { handle: "18mstalberg", url: "https://github.com/18mstalberg" },

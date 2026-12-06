@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
-import { LuArrowRight, LuBolt, LuLayoutDashboard, LuLock, LuMonitor, LuPawPrint, LuScanBarcode } from "react-icons/lu";
+import { LuArrowRight, LuBolt, LuLayoutDashboard, LuLock, LuMonitor, LuPawPrint, LuReceipt, LuScanBarcode } from "react-icons/lu";
 import { SiAmazonwebservices } from "react-icons/si";
 import type { Project } from "../../data/projects";
 
@@ -243,11 +243,53 @@ const MobileArt = () => (
     </>
 );
 
+/** Second Wind: a customer chat on the left, the priced repair request it produces on the right. */
+const IntakeArt = () => (
+    <>
+        <Window title="intake — customer chat" className="left-[6%] top-[12%] -bottom-[6%] w-[52%]">
+            <div className="space-y-[1.4cqw] p-[2cqw] text-[1.5cqw] leading-snug">
+                <p className="ml-auto w-fit max-w-[85%] rounded-[1.2cqw] rounded-br-[0.3cqw] bg-[var(--accent)]/20 px-[1.4cqw] py-[0.9cqw] text-white/85">
+                    The hip-belt buckle on my backpack snapped
+                </p>
+                <p className="w-fit max-w-[85%] rounded-[1.2cqw] rounded-bl-[0.3cqw] bg-white/[0.06] px-[1.4cqw] py-[0.9cqw] text-white/70">
+                    I can help. Is the strap itself damaged, or just the buckle?
+                </p>
+                <p className="ml-auto w-fit max-w-[85%] rounded-[1.2cqw] rounded-br-[0.3cqw] bg-[var(--accent)]/20 px-[1.4cqw] py-[0.9cqw] text-white/85">
+                    Just the buckle
+                </p>
+                <p className="w-fit max-w-[85%] rounded-[1.2cqw] rounded-bl-[0.3cqw] bg-white/[0.06] px-[1.4cqw] py-[0.9cqw] text-white/70">
+                    Got it. Will you drop it off or ship it in?
+                </p>
+            </div>
+        </Window>
+        <div className="absolute right-[6%] top-[24%] w-[34%] rounded-[1.6cqw] border border-white/10 bg-bg-raised/90 p-[1.8cqw] shadow-[0_3cqw_6cqw_-2cqw_rgb(0_0_0/0.8)]">
+            <p className="flex items-center gap-[0.8cqw] text-[1.6cqw] font-semibold text-white/90">
+                <LuReceipt className="size-[2cqw] text-[var(--accent)]" />
+                Repair request
+            </p>
+            <ul className="mt-[1.4cqw] divide-y divide-white/[0.06] font-mono text-[1.25cqw]">
+                <li className="flex justify-between py-[0.7cqw] text-white/70">
+                    <span>Replace buckle</span>
+                    <span className="text-white/85">$18–24</span>
+                </li>
+                <li className="flex justify-between py-[0.7cqw] text-white/40">
+                    <span>Handoff</span>
+                    <span className="text-amber-300/80">asking…</span>
+                </li>
+            </ul>
+            <p className="mt-[1.2cqw] rounded-[0.6cqw] bg-[var(--accent)]/15 px-[1cqw] py-[0.4cqw] text-center font-mono text-[1.1cqw] text-[var(--accent)]">
+                priced from shop catalog
+            </p>
+        </div>
+    </>
+);
+
 const ART = {
     terminal: TerminalArt,
     pipeline: PipelineArt,
     ocpp: OcppArt,
     mobile: MobileArt,
+    intake: IntakeArt,
 };
 
 type ProjectCoverProps = {

@@ -1,5 +1,5 @@
 export const objective =
-    "Software engineer who works directly with clients to scope, build, and deploy full-stack applications, backend systems, and cloud infrastructure. Experienced as the day-to-day technical contact on client projects: running standups, turning feedback into working software, and documenting systems so client teams can operate them. Strong focus on system architecture and building software with long-term maintainability in mind.";
+    "Software engineer experienced in full-stack development, backend systems, data integration and cloud infrastructure. Independently designed, deployed and supported production systems and worked directly with clients to define requirements, evaluate technical tradeoffs and deliver AI-enabled applications.";
 
 export type Experience = {
     id: string;
@@ -22,14 +22,13 @@ export const experiences: Experience[] = [
         monogram: "RR",
         location: "Remote",
         timeframe: "Nov 2025 – Nov 2026",
-        technologies: "TypeScript, React, Ruby on Rails, PostgreSQL, AWS, Terraform, Nx, GitHub Actions",
+        technologies: "TypeScript, React, Rails, PostgreSQL, AWS, Terraform, Nx, pnpm, Webpack, GitHub Actions",
         achievements: [
-            "Maintained AWS and Terraform-managed Coder developer environments, configuring compute resources, environment settings, shared infrastructure components, and access controls.",
-            "Diagnosed production issues across application, database, and infrastructure layers; used logs, automated testing, and code review to identify root causes and improve reliability.",
-            "Led migration of Rails-rendered workflows to React and TypeScript within an Nx monorepo, improving modularity and separation between frontend and backend code.",
-            "Built Rails APIs, background jobs, and PostgreSQL-backed features used for sales, customer management, operations, billing, and internal workflows.",
-            "Documented technical requirements and implementation decisions, participated in architecture reviews, and collaborated with engineering teams on system improvements.",
-            "Used written specifications, agentic coding tools, and MCP integrations as part of feature development and architecture reviews.",
+            "Implemented an Nx upgrade across company projects, restructuring dependency management with pnpm and Node.js to support independent project evolution.",
+            "Migrated legacy Rails/HAML workflows to React and TypeScript using Webpack and reusable frontend components.",
+            "Developed REST APIs, background jobs, PostgreSQL features, and integrations for sales, customer management, billing, and operations.",
+            "Diagnosed production issues, wrote RSpec and Vitest tests, and improved GitHub Actions CI/CD workflows using AI-assisted development and code review.",
+            "Maintained AWS and Terraform infrastructure for Coder development environments, including reusable modules and automated provisioning.",
         ],
     },
     {
@@ -40,15 +39,17 @@ export const experiences: Experience[] = [
         location: "Bend, OR",
         timeframe: "Jun 2024 – Present",
         employmentNote: "Full-time through Oct 2025; part-time contract since Nov 2025",
-        technologies: "TypeScript, React, Python, PostgreSQL, AWS, Terraform, Docker, Flutter, Firebase, Supabase",
+        technologies: "TypeScript, Next.js, React, Python, PostgreSQL, Neon, AWS, Terraform, Flutter, Clerk, Vercel, Heroku",
         achievements: [
-            "Independently architected and built a HIPAA-compliant healthcare monitoring system, integrating a Python computer-vision desktop agent, authenticated real-time dashboard, and AWS infrastructure. Monitored 100+ patient monitors across dozens of healthcare locations, detecting alerts in under one second.",
-            "Served as day-to-day technical contact for client projects, and sole contact for EVMatch: ran weekly standups, turned issues and feedback from Slack, email, text, and calls into tickets, and demoed solutions to refine them with clients.",
-            "Configured secure AWS networking for healthcare applications, including VPCs, subnets, VPN connectivity, security groups, private database access, and IAM policies.",
-            "Designed and deployed AWS infrastructure using EC2, RDS, Lambda, S3, Terraform, and Docker; configured monitoring, secure access, and automated deployment workflows.",
-            "Implemented and troubleshot OCPP integrations across charging hardware, network-connected devices, and cloud management platforms, diagnosing communication and interoperability issues. EVMatch then contracted me directly (Dec 2025 – Apr 2026) to migrate charger functionality from OCPI to OCPP.",
-            "Built and launched a subscription mobile app for iOS and Android as its sole developer, including barcode scanning, AI-powered product recommendations, a catalog with thousands of items, authentication, a Supabase backend, and RevenueCat payments.",
-            "Wrote client documentation and walkthroughs for the systems I delivered, covering dashboard use, automated alert calls to on-site staff, and admin user setup, so client teams could run them on their own.",
+            "Sole developer for LOMA, a contractor operations platform; own full-stack development, cloud infrastructure and production support, and advise on partner requirements.",
+            "Implemented employee roles and permissions, administrative auditing, automated email notifications, and supporting PostgreSQL migrations.",
+            "Participated in client discovery, defined requirements, recommended architecture, evaluated feasibility and estimated effort; conducted demos and supported production rollouts.",
+            "Day-to-day technical contact for clients: ran standups, triaged Slack and email issues, provided status and root-cause updates, and wrote documentation and training materials for client teams.",
+            "Built spreadsheet import and normalization scripts processing hundreds of records per batch for franchise organizations; validated records and coordinated corrections with clients.",
+            "Independently built, deployed and supported a HIPAA-compliant healthcare alarm monitoring system using screenshot-based computer vision, custom APIs and a real-time dashboard; sub-second detection across 100+ monitors.",
+            "Sole developer of a launched subscription mobile app serving paying customers, with AI-generated product guidance personalized to pet profiles, barcode scanning, a catalog of thousands of products and payments.",
+            "Designed secure AWS infrastructure with Terraform, VPC networking, private database access and IAM; automated deployments and configured monitoring.",
+            "Integrated EV charging hardware with cloud management platforms using OCPP and diagnosed communication failures; later contracted directly by EVMatch to migrate charger functionality from OCPI to OCPP.",
         ],
     },
     {
@@ -60,8 +61,8 @@ export const experiences: Experience[] = [
         timeframe: "Sep 2023 – Jun 2024",
         technologies: "Python, FastAPI, AWS (EC2, S3, RDS), Docker",
         achievements: [
-            "Led cloud infrastructure work for a grant-funded research project, deploying AWS EC2, S3, and RDS resources and containerized Python services.",
-            "Collaborated with researchers to define infrastructure requirements and technical solutions; explained computer science concepts to students with varying technical backgrounds.",
+            "Led cloud infrastructure work for an FFAR- and Kroger-funded food waste research project, provisioning AWS resources and deploying containerized Python APIs.",
+            "Worked with researchers to define requirements and design technical solutions; tutored students in computer science.",
         ],
     },
 ];
@@ -117,62 +118,18 @@ export const skillCategories: SkillCategory[] = [
     },
     {
         title: "Frameworks & APIs",
-        skills: [
-            "React",
-            "Next.js",
-            "Node.js",
-            "Ruby on Rails",
-            "FastAPI",
-            "Flutter",
-            "Tailwind CSS",
-            "REST APIs",
-            "GraphQL",
-            "Axum",
-            "Background Jobs",
-        ],
+        skills: ["React", "Next.js", "Node.js", "Ruby on Rails", "FastAPI", "Flutter", "Tailwind CSS", "REST APIs", "GraphQL", "Axum", "Background Jobs"],
     },
     {
         title: "Cloud & Infrastructure",
-        skills: [
-            "AWS (EC2, Lambda, S3, RDS, Cognito, IAM, VPC, CloudWatch, ECS)",
-            "Docker",
-            "Kubernetes (K8s)",
-            "Terraform",
-            "GitHub Actions",
-            "CI/CD",
-            "Linux",
-        ],
+        skills: ["AWS (EC2, Lambda, S3, RDS, Cognito, IAM, VPC, CloudWatch, ECS)", "Terraform", "Docker", "Kubernetes", "GitHub Actions", "CI/CD", "Vercel", "Heroku", "Linux"],
     },
     {
         title: "Databases & Platforms",
-        skills: [
-            "PostgreSQL",
-            "MySQL",
-            "Supabase",
-            "Firebase",
-            "Content Management Systems (CMS)",
-            "Data Modeling",
-            "Query Optimization",
-        ],
+        skills: ["PostgreSQL", "Neon", "MySQL", "Supabase", "Firebase", "Clerk", "Data Modeling", "Query Optimization", "Data Transformation", "Validation"],
     },
     {
         title: "Engineering Practices & Tools",
-        skills: [
-            "Git",
-            "GitHub",
-            "Nx",
-            "Agile",
-            "System Design",
-            "Automated Testing",
-            "RSpec",
-            "Vitest",
-            "Sentry",
-            "Datadog",
-            "LLM Integration",
-            "MCP",
-            "RAG",
-            "Claude Code",
-            "Spec-Driven Development",
-        ],
+        skills: ["Git", "Nx", "pnpm", "System Design", "RBAC", "Automated Testing", "RSpec", "Vitest", "Sentry", "Datadog", "LLM Integration", "MCP", "RAG", "Claude Code"],
     },
 ];

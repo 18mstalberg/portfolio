@@ -3,7 +3,7 @@ import holisticPetHubShots from "../../../assets/holistic-pet-hub.jpg";
 export type ProjectStatus = "Complete" | "In progress";
 
 // Built-in illustrated covers. Set `image` on a project to use a real screenshot instead.
-export type CoverArt = "terminal" | "pipeline" | "ocpp" | "mobile";
+export type CoverArt = "terminal" | "pipeline" | "ocpp" | "mobile" | "intake";
 
 export type Project = {
     id: string;
@@ -37,6 +37,25 @@ export type Project = {
 // Featured projects render first and larger. Only list a project once its repo is public —
 // reviewers will click through.
 export const projects: Project[] = [
+    {
+        id: "second-wind",
+        name: "Second Wind",
+        context: "Product in development · built with a local repair shop",
+        tagline: "An AI intake assistant that turns a customer's repair description into a priced request for shop staff",
+        description:
+            "A product I'm building for repair shops. Customers describe what needs fixing in a chat, the assistant asks follow-up questions, and staff receive a priced repair request ready to review. I'm designing it with a local repair shop around how they actually take in and price work.",
+        highlights: [
+            "Built the intake assistant: it asks follow-up questions, works out which of the shop's catalog services a repair needs, and hands staff a priced repair request.",
+            "The model never sets prices. It picks services from the shop's catalog, and my pricing code calculates the estimate.",
+            "Model output is structured and validated with Zod, with a correction call when an answer doesn't fit the catalog and app-side rules so a wrong model decision can't leave an outdated repair ready to send.",
+            "Found and fixed model failure modes by changing the structure of its output, not just the prompt, then measured each fix with live runs and free replays of saved model responses.",
+            "Analyzed the shop's existing order system to map its pricing model to the new catalog and list the cases that could produce a wrong quote.",
+            "Saved chats with version checks, Supabase auth, a staff dashboard, and unit tests that use mocked models.",
+        ],
+        technologies: ["TypeScript", "Next.js", "Vercel AI SDK", "LLM Integration", "Zod", "Supabase", "PostgreSQL", "Vitest"],
+        cover: { art: "intake", accent: "#a78bfa" },
+        status: "In progress",
+    },
     {
         id: "rust-reverse-proxy",
         name: "Rust Reverse Proxy",
