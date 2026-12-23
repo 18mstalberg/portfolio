@@ -4,6 +4,7 @@ import {
   LuCloudCog,
   LuCode,
   LuDatabase,
+  LuShieldCheck,
   LuWrench,
 } from "react-icons/lu";
 import { skillCategories } from "../../data/resume";
@@ -17,11 +18,9 @@ const CATEGORY_META: Record<string, { icon: IconType; span: string }> = {
   Languages: { icon: LuCode, span: "lg:col-span-3" },
   "Frameworks & APIs": { icon: LuBlocks, span: "lg:col-span-3" },
   "Cloud & Infrastructure": { icon: LuCloudCog, span: "lg:col-span-3" },
+  "IT & Systems": { icon: LuShieldCheck, span: "lg:col-span-3" },
   "Databases & Platforms": { icon: LuDatabase, span: "lg:col-span-3" },
-  "Engineering Practices & Tools": {
-    icon: LuWrench,
-    span: "sm:col-span-2 lg:col-span-6",
-  },
+  "Engineering Practices & Tools": { icon: LuWrench, span: "lg:col-span-3" },
 };
 
 /** A skill with a parenthetical (e.g. AWS services) gets a full-width row with the details listed underneath. */
@@ -60,7 +59,7 @@ const Skills = () => (
           id="skills-title"
           eyebrow="Skills"
           title="The stack I build with and skills I bring."
-          description="Languages, frameworks, and infrastructure I've used to ship production systems alongside skills I bring to the table"
+          description="Languages, frameworks, and infrastructure I've used to ship production systems, plus the Microsoft 365, networking and support work that keeps a business running."
         />
       </Reveal>
 

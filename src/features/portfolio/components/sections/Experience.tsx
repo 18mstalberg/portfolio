@@ -80,7 +80,7 @@ const Experience = () => (
                     id="experience-title"
                     eyebrow="Experience"
                     title="Where I've been building."
-                    description="Product teams, client studios, and research work, spanning web, mobile, backend, and cloud."
+                    description="Product teams, client studios, IT consulting, and research work, spanning web, mobile, backend, cloud, and Microsoft 365."
                 />
             </Reveal>
 

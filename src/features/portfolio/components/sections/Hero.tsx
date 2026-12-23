@@ -23,8 +23,9 @@ const CodeCard = () => (
             <code>
                 <span className="text-[#e6c07b]">const</span> <span className="text-fg">engineer</span> = {"{"}
                 {"\n  "}role: <span className="text-accent-soft">"Software Engineer"</span>,
-                {"\n  "}focus: [<span className="text-accent-soft">"backend"</span>, <span className="text-accent-soft">"cloud"</span>],
+                {"\n  "}focus: [<span className="text-accent-soft">"backend"</span>, <span className="text-accent-soft">"cloud"</span>, <span className="text-accent-soft">"IT"</span>],
                 {"\n  "}stack: [<span className="text-accent-soft">"TS"</span>, <span className="text-accent-soft">"Rails"</span>, <span className="text-accent-soft">"Python"</span>],
+                {"\n  "}admin: [<span className="text-accent-soft">"M365"</span>, <span className="text-accent-soft">"Entra ID"</span>],
                 {"\n  "}ships: <span className="text-glow">"to production"</span>,
                 {"\n"}
                 {"}"};

@@ -1,5 +1,5 @@
 export const objective =
-    "Software engineer experienced in full-stack development, backend systems, data integration and cloud infrastructure. Independently designed, deployed and supported production systems and worked directly with clients to define requirements, evaluate technical tradeoffs and deliver AI-enabled applications.";
+    "Software engineer experienced in full-stack development, backend systems, data integration and cloud infrastructure, who also manages Microsoft 365, Entra ID, email and day-to-day IT support for businesses. Independently designed, deployed and supported production systems and worked directly with clients to define requirements, evaluate technical tradeoffs and deliver AI-enabled applications.";
 
 export type Experience = {
     id: string;
@@ -15,6 +15,22 @@ export type Experience = {
 };
 
 export const experiences: Experience[] = [
+    {
+        id: "rugged-thread",
+        role: "Software & IT Consultant",
+        company: "Rugged Thread",
+        monogram: "RT",
+        location: "Bend, OR",
+        timeframe: "Oct 2026 – Present",
+        employmentNote: "Part-time contract",
+        technologies: "Microsoft 365, Entra ID, SharePoint, OneDrive, Microsoft Teams, Exchange Online, DNS & MX, Website Performance",
+        achievements: [
+            "Manage Microsoft 365 through the Admin Center and Entra ID, including user accounts and support, SharePoint, OneDrive and Microsoft Teams.",
+            "Troubleshoot email delivery, configure DNS and MX records, and plan the migration from DreamHost to Exchange Online.",
+            "Diagnose slow website load times and improve caching, plugins and hosting configuration.",
+            "Develop software to support the company's repair workflows.",
+        ],
+    },
     {
         id: "roadrunner",
         role: "Full-Stack Software Engineer",
@@ -37,18 +53,18 @@ export const experiences: Experience[] = [
         company: "Uptech Studio",
         monogram: "U",
         location: "Bend, OR",
-        timeframe: "Jun 2024 – Present",
+        timeframe: "Oct 2024 – Present",
         employmentNote: "Full-time through Oct 2025; part-time contract since Nov 2025",
         technologies: "TypeScript, Next.js, React, Python, PostgreSQL, Neon, AWS, Terraform, Flutter, Clerk, Vercel, Heroku",
         achievements: [
             "Sole developer for LOMA, a contractor operations platform; own full-stack development, cloud infrastructure and production support, and advise on partner requirements.",
-            "Implemented employee roles and permissions, administrative auditing, automated email notifications, and supporting PostgreSQL migrations.",
+            "Implemented employee roles and permissions, multi-factor authentication, administrative auditing, automated email notifications, and supporting PostgreSQL migrations.",
             "Participated in client discovery, defined requirements, recommended architecture, evaluated feasibility and estimated effort; conducted demos and supported production rollouts.",
-            "Day-to-day technical contact for clients: ran standups, triaged Slack and email issues, provided status and root-cause updates, and wrote documentation and training materials for client teams.",
+            "Day-to-day technical contact for clients: ran standups, triaged issues over Slack, Microsoft Teams and email, provided status and root-cause updates, and wrote documentation and training materials for client teams.",
             "Built spreadsheet import and normalization scripts processing hundreds of records per batch for franchise organizations; validated records and coordinated corrections with clients.",
             "Independently built, deployed and supported a HIPAA-compliant healthcare alarm monitoring system using screenshot-based computer vision, custom APIs and a real-time dashboard; sub-second detection across 100+ monitors.",
             "Sole developer of a launched subscription mobile app serving paying customers, with AI-generated product guidance personalized to pet profiles, barcode scanning, a catalog of thousands of products and payments.",
-            "Designed secure AWS infrastructure with Terraform, VPC networking, private database access and IAM; automated deployments and configured monitoring.",
+            "Designed secure AWS infrastructure with Terraform, VPC networking, security groups, VPN access, private database access and IAM; automated deployments and configured monitoring.",
             "Integrated EV charging hardware with cloud management platforms using OCPP and diagnosed communication failures; later contracted directly by EVMatch to migrate charger functionality from OCPI to OCPP.",
         ],
     },
@@ -125,11 +141,15 @@ export const skillCategories: SkillCategory[] = [
         skills: ["AWS (EC2, Lambda, S3, RDS, Cognito, IAM, VPC, CloudWatch, ECS)", "Terraform", "Docker", "Kubernetes", "GitHub Actions", "CI/CD", "Vercel", "Heroku", "Linux"],
     },
     {
+        title: "IT & Systems",
+        skills: ["Microsoft 365 (Admin Center, Entra ID, SharePoint, OneDrive, Teams, Exchange Online)", "Google Workspace", "Windows", "macOS", "DNS & MX", "VPNs", "Wireshark", "CCNA Lab (TCP/IP, DHCP, VLANs, Routing)", "User Support", "Troubleshooting"],
+    },
+    {
         title: "Databases & Platforms",
         skills: ["PostgreSQL", "Neon", "MySQL", "Supabase", "Firebase", "Clerk", "Data Modeling", "Query Optimization", "Data Transformation", "Validation"],
     },
     {
         title: "Engineering Practices & Tools",
-        skills: ["Git", "Nx", "pnpm", "System Design", "RBAC", "Automated Testing", "RSpec", "Vitest", "Sentry", "Datadog", "LLM Integration", "MCP", "RAG", "Claude Code"],
+        skills: ["Git", "Nx", "pnpm", "System Design", "RBAC", "MFA", "Automated Testing", "RSpec", "Vitest", "Sentry", "Datadog", "LLM Integration", "MCP", "RAG", "Claude Code"],
     },
 ];
