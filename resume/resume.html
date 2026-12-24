@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Micah Stalberg Resume</title>
+<style>
+  @page { size: Letter; margin: 0.6in 0.75in 0.55in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #1f2a37; --navy: #2b4560; --muted: #5d6673; --rule: #b9c0c8; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10pt; line-height: 1.3; color: var(--ink); }
+  header { border-bottom: 2.2pt solid #34495e; padding-bottom: 9pt; }
+  h1 { font-size: 26pt; font-weight: 700; letter-spacing: 0.2pt; color: #253445; line-height: 1.05; }
+  .title { margin-top: 7pt; font-size: 10.5pt; color: var(--muted); }
+  .title b { color: var(--navy); letter-spacing: 0.3pt; margin-right: 5pt; }
+  .contact { margin-top: 7pt; font-size: 9.5pt; color: var(--muted); line-height: 1.5; }
+  .dot { margin: 0 4pt; }
+  section { margin-top: 13pt; }
+  h2 { font-size: 10pt; font-weight: 700; letter-spacing: 0.4pt; text-transform: uppercase; color: var(--navy);
+       border-bottom: 0.75pt solid var(--rule); padding-bottom: 5pt; margin-bottom: 7pt; }
+  p.profile { margin-top: 2pt; }
+  .skills p { margin-bottom: 3.5pt; }
+  .skills b { color: var(--ink); }
+  .job { margin-bottom: 9pt; }
+  .row, .org, .tech { break-after: avoid-page; }
+  li { break-inside: avoid-page; }
+  .job:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  .role { font-weight: 700; font-size: 10.8pt; }
+  .date { color: var(--muted); font-size: 9.8pt; white-space: nowrap; }
+  .org { margin-top: 2pt; color: var(--muted); }
+  .org b { color: var(--ink); }
+  .sep { margin: 0 4pt; }
+  .tech { margin-top: 3pt; font-size: 9.4pt; color: var(--muted); }
+  .tech b { color: var(--navy); margin-right: 3pt; }
+  ul { margin-top: 4pt; list-style: none; }
+  li { position: relative; padding-left: 11pt; margin-bottom: 2.5pt; }
+  li::before { content: "•"; position: absolute; left: 2pt; color: var(--muted); }
+  .cred { margin-bottom: 6pt; }
+  .cred .sub { color: var(--muted); margin-top: 1pt; }
+  .inprogress { color: var(--muted); font-weight: 400; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MICAH STALBERG</h1>
+  <div class="title"><b>SOFTWARE ENGINEER</b>FULL-STACK&nbsp; / &nbsp;BACKEND SYSTEMS &amp; CLOUD ARCHITECTURE</div>
+  <div class="contact">
+    Central Oregon<span class="dot">·</span>micahrain2000@gmail.com<br />
+    github.com/18mstalberg<span class="dot">·</span>18mstalberg.github.io/portfolio/
+  </div>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p class="profile">Software engineer experienced in full-stack development, backend systems, data integration and cloud infrastructure. Independently designed, deployed and supported production systems and worked directly with clients to define requirements, evaluate technical tradeoffs and deliver AI-enabled applications.</p>
+</section>
+
+<section class="skills">
+  <h2>Technical Skills</h2>
+  <p><b>Languages:</b> TypeScript, JavaScript, Python, Ruby, SQL, Rust, Dart, HTML5, CSS3</p>
+  <p><b>Frameworks &amp; APIs:</b> React, Next.js, Node.js, Ruby on Rails, FastAPI, Flutter, Tailwind CSS, REST APIs, GraphQL, Axum, Background Jobs</p>
+  <p><b>Cloud &amp; Infrastructure:</b> AWS (EC2, Lambda, S3, RDS, Cognito, IAM, VPC, CloudWatch, ECS), Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, Vercel, Heroku, Linux</p>
+  <p><b>Databases &amp; Platforms:</b> PostgreSQL, Neon, MySQL, Supabase, Firebase, Clerk, Data Modeling, Query Optimization, Data Transformation, Validation</p>
+  <p><b>IT &amp; Systems Administration:</b> Microsoft 365 Admin Center, Entra ID, Exchange Online, SharePoint, OneDrive, Microsoft Teams, Google Workspace, Windows, macOS</p>
+  <p><b>Networking &amp; Technical Support:</b> DNS/MX, Wi-Fi, VPNs, TCP/IP and DHCP, hardware and software troubleshooting, email deliverability</p>
+  <p><b>Engineering Practices &amp; Tools:</b> Git, Nx, pnpm, System Design, RBAC, MFA, Automated Testing, RSpec, Vitest, Sentry, Datadog, LLM Integration, MCP, RAG, Claude Code</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="row"><span class="role">Software &amp; IT Consultant</span><span class="date">Oct 2026 – Present</span></div>
+    <div class="org"><b>Rugged Thread</b><span class="sep">|</span>Bend, OR<span class="sep">|</span>Part-time contract</div>
+    <div class="tech"><b>Technologies</b>TypeScript, Next.js, PostgreSQL, Supabase, LLM APIs, Microsoft 365, Entra ID, DNS</div>
+    <ul>
+      <li>Develop full-stack business management software for inventory tracking, order management and repair operations.</li>
+      <li>Work directly with the business owner to identify workflow bottlenecks and integration and automation opportunities; define requirements, evaluate technical options and estimate project scope and costs.</li>
+      <li>Administer Microsoft 365, support SharePoint, OneDrive and Microsoft Teams users, troubleshoot email delivery and DNS/MX configuration, and plan migration from DreamHost to Exchange Online.</li>
+      <li>Diagnose website performance issues and improve caching, plugin and hosting configurations.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row"><span class="role">Full-Stack Software Engineer</span><span class="date">Nov 2025 – Nov 2026</span></div>
+    <div class="org"><b>RoadRunner</b><span class="sep">|</span>Remote</div>
+    <div class="tech"><b>Technologies</b>TypeScript, React, Rails, PostgreSQL, AWS, Terraform, Nx, pnpm, Webpack, GitHub Actions</div>
+    <ul>
+      <li>Implemented an Nx upgrade across company projects, restructuring dependency management with pnpm and Node.js to support independent project evolution.</li>
+      <li>Developed REST APIs, background jobs, PostgreSQL features, and integrations for sales, customer management, billing, and operations.</li>
+      <li>Diagnosed production issues, wrote RSpec and Vitest tests, and improved GitHub Actions CI/CD workflows using AI-assisted development and code review.</li>
+      <li>Maintained AWS and Terraform infrastructure for Coder development environments, including reusable modules and automated provisioning.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row"><span class="role">Full-Stack Software Engineer</span><span class="date">Oct 2024 – Present</span></div>
+    <div class="org"><b>Uptech Studio</b><span class="sep">|</span>Bend, OR<span class="sep">|</span>Full-time through Oct 2025; part-time contract since Nov 2025</div>
+    <div class="tech"><b>Technologies</b>TypeScript, Next.js, React, Python, PostgreSQL, Neon, AWS, Terraform, Flutter, Clerk, Vercel, Heroku</div>
+    <ul>
+      <li>Sole developer for LOMA, a contractor operations platform; own full-stack development, cloud infrastructure and production support, and advise on partner requirements.</li>
+      <li>Implemented employee roles and permissions, multi-factor authentication, administrative auditing, automated email notifications, and supporting PostgreSQL migrations.</li>
+      <li>Participated in client discovery, defined requirements, recommended architecture, evaluated feasibility and estimated effort; conducted demos and supported production rollouts.</li>
+      <li>Day-to-day technical contact for clients: ran standups, triaged issues over Slack, Microsoft Teams and email, provided status and root-cause updates, and wrote documentation and training materials for client teams.</li>
+      <li>Built spreadsheet import and normalization scripts processing hundreds of records per batch for franchise organizations; validated records and coordinated corrections with clients.</li>
+      <li>Independently built, deployed and supported a HIPAA-compliant healthcare alarm monitoring system using screenshot-based computer vision, custom APIs and a real-time dashboard; sub-second detection across 100+ monitors.</li>
+      <li>Sole developer of a launched subscription mobile app serving paying customers, with AI-generated product guidance personalized to pet profiles, barcode scanning, a catalog of thousands of products and payments.</li>
+      <li>Designed secure AWS infrastructure with Terraform, VPC networking, security groups, VPN access, private database access and IAM; automated deployments and configured monitoring.</li>
+      <li>Integrated EV charging hardware with cloud management platforms using OCPP and diagnosed communication failures; later contracted directly by EVMatch to migrate charger functionality from OCPI to OCPP.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="row"><span class="role">Research Assistant &amp; Computer Science Tutor</span><span class="date">Sep 2023 – Jun 2024</span></div>
+    <div class="org"><b>Oregon State University – Cascades</b><span class="sep">|</span>Bend, OR</div>
+    <div class="tech"><b>Technologies</b>Python, FastAPI, AWS (EC2, S3, RDS), Docker</div>
+    <ul>
+      <li>Led cloud infrastructure work for an FFAR- and Kroger-funded food waste research project, provisioning AWS resources and deploying containerized Python APIs.</li>
+      <li>Worked with researchers to define requirements and design technical solutions; tutored students in computer science.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education &amp; Credentials</h2>
+  <div class="cred">
+    <div class="row"><b>B.S., Computer Science | Minor in Mathematics</b><span class="date">Jun 2024</span></div>
+    <div class="sub">Oregon State University – Cascades, Bend, OR · GPA 4.0</div>
+  </div>
+  <div class="cred">
+    <div class="row"><b>AWS Certified Cloud Practitioner (CLF-C02)</b><span class="date">Jun 2025</span></div>
+    <div class="sub">Amazon Web Services</div>
+  </div>
+  <div class="cred"><b>CCNA (200-301)</b> <span class="inprogress">— In progress</span></div>
+  <div class="cred"><div class="row"><b>HIPAA for Business Associates Training</b><span class="date">Feb 2025</span></div></div>
+</section>
+</body>
+</html>
